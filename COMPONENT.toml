@@ -1,0 +1,4 @@
+[component]
+name="SigmaOS-media-player"
+tier=1
+language="rust"
