@@ -8,28 +8,28 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-media-player
 - **Description:** Media player component for SigmaOS — audio/video playback, playlists, and media libraries
-- **Implementation:** Rust — 1 source file(s), ~16 LOC + 1 shell script(s), ~76 LOC
-- **Language:** rust · **Maturity:** Scaffold
+- **Implementation:** Rust — 5 source file(s), ~1009 LOC + 1 shell script(s), ~76 LOC
+- **Language:** rust · **Maturity:** Beta
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs: onboard component to fleet standard (manifest contract, license, status, interconnect) (2026-12-25)
-- **Working tree:** clean
+- **Working tree:** 9 uncommitted change(s)
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-media-player.git
 - **Unpushed commits:** 0
-- **Registry:** NOT in COMPONENTS.toml
+- **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** sigmaos-media-player
 - **Depends on:** —
 
 ## What's next
 
-- **Declared maturity:** `Scaffold`
-- **Next milestone:** Real implementation
-- **Test evidence:** Inline unit tests in src/main.rs
-- Declared next milestone: Real implementation
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- **Declared maturity:** `Beta`
+- **Next milestone:** mpv delegation, XSPF/ASX, tag scanner, MPRIS2
+- **Test evidence:** 18 unit tests; cargo test green; e2e load/status/next/shuffle/repeat verified
+- Declared next milestone: mpv delegation, XSPF/ASX, tag scanner, MPRIS2
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development

@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-media-player"
 tier = 1
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "Media player component for SigmaOS — audio/video playback, playlists, and media libraries"
@@ -12,6 +12,6 @@ provides = ["sigmaos-media-player"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Inline unit tests in src/main.rs"
-next_milestone = "Real implementation"
+status = "Beta"
+test_evidence = "18 unit tests; cargo test green; e2e load/status/next/shuffle/repeat verified"
+next_milestone = "mpv delegation, XSPF/ASX, tag scanner, MPRIS2"

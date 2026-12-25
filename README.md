@@ -1,32 +1,40 @@
 # SigmaOS-media-player
 
-Media player component for SigmaOS — audio/video playback, playlists, and media libraries
+Playlist and playback-queue engine for SigmaOS — M3U/M3U8/PLS parsing,
+repeat/shuffle queue, persistent player state.
 
-- **Category:** System
-- **Engine:** component
-- **Tier:** 1
-- **Language:** Rust
-- **Provides:** sigmaos-media-player
+Inspired by `amarok`, `exaile`, and `vlc`'s playlist model. This crate
+owns queue/playlist logic; actual decode/playback is delegated to
+external players (mpv/celluloid) via the emitted track list.
 
-Part of the [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS)
-multi-repository component ecosystem.
+## Commands
+
+```sh
+sigmaos-media-player info <playlist.m3u|pls> [--json]
+sigmaos-media-player load <playlist>     # into player state
+sigmaos-media-player status [--json]
+sigmaos-media-player now-playing
+sigmaos-media-player next | prev | jump <n>
+sigmaos-media-player shuffle on|off [--seed N]   # deterministic order
+sigmaos-media-player repeat off|all|one
+```
+
+State persists at `~/.local/state/sigmaos-media-player/state.json`
+(override with `--state`).
 
 ## Build & Test
 
 ```sh
 cargo build
-cargo test
-cargo clippy -- -D warnings
+cargo test            # 18 tests
+cargo clippy --all-targets -- -D warnings
 cargo fmt --check
 ```
 
-## Contract
+- **Category:** Multimedia
+- **Language:** Rust
+- **License:** GPL-3.0-or-later
+- **Provides:** `sigmaos-media-player`
 
-This component declares its interface in `COMPONENT.toml`:
-
-- `provides` — capabilities other components may depend on
-- `depends_on` — component names this component requires
-
-## License
-
-GPL-3.0-or-later — see [LICENSE](LICENSE).
+Part of the [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS)
+multi-repository component ecosystem.
