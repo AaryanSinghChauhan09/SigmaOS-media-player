@@ -1,6 +1,6 @@
 # SigmaOS-media-player
 
-Media player component for SigmaOS — audio/video playback, playlists, and media libraries
+Playlist/queue engine — M3U/PLS parsing, repeat modes, deterministic seeded shuffle, persistent state
 
 ## Overview
 

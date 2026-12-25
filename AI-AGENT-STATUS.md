@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-media-player
-- **Description:** Media player component for SigmaOS — audio/video playback, playlists, and media libraries
+- **Description:** Playlist/queue engine — M3U/PLS parsing, repeat modes, deterministic seeded shuffle, persistent state
 - **Implementation:** Rust — 5 source file(s), ~1009 LOC + 1 shell script(s), ~76 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** no `tests/` dir · **CI workflows:** 1

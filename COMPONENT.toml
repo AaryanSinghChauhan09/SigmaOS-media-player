@@ -4,7 +4,7 @@ tier = 1
 stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "Media player component for SigmaOS — audio/video playback, playlists, and media libraries"
+description = "Playlist/queue engine — M3U/PLS parsing, repeat modes, deterministic seeded shuffle, persistent state"
 upstream = []
 
 [contract]

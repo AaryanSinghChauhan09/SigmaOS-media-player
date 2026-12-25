@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Playlist engine — M3U/PLS parsing, repeat/shuffle queue, persistent state
+- **Description:** Playlist/queue engine — M3U/PLS parsing, repeat modes, deterministic seeded shuffle, persistent state
 - **Working State:** **Implemented — engine + CLI complete**
 - **Declared Maturity:** `Beta`
 - **Test Evidence:** 18 unit tests (EXTINF/PLS parse, relative-path resolution, artist-title split, queue advance/retreat/jump bounds, repeat off/all/one, deterministic seeded shuffle permutation + full coverage, state JSON roundtrip); fmt/clippy clean; e2e verified: load→status→next→shuffle→repeat against a fixture M3U

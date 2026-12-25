@@ -4,7 +4,7 @@ version="0.1.0"
 edition="2021"
 license="GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-media-player"
-description = "Media player component for SigmaOS — audio/video playback, playlists, and media libraries"
+description = "Playlist/queue engine — M3U/PLS parsing, repeat modes, deterministic seeded shuffle, persistent state"
 [[bin]]
 name="sigmaos-media-player"
 path="src/main.rs"
