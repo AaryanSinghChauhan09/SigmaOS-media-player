@@ -4,7 +4,7 @@ Playlist/queue engine — M3U/PLS parsing, repeat modes, deterministic seeded sh
 
 ## Overview
 
-`SigmaOS-media-player` is a SigmaOS component repository (tier 1, scaffold maturity).
+`SigmaOS-media-player` is a SigmaOS component repository (tier 1, Beta maturity).
 It follows the fleet-wide engineering principles: single responsibility,
 fail-fast errors, secure defaults, AAA-tested code, and SigmaOS identity
 only.
